@@ -95,5 +95,5 @@ https://whatsapp-chat-analyzer-2-d5m2.onrender.com
 
 ## 🙋‍♂️ Author
 
-**Sujal Songire**  
-Feel free to connect on [LinkedIn](www.linkedin.com/in/sujal-songire) or contribute via PRs!
+**Sanket Rathod**  
+Feel free to connect on [LinkedIn](www.linkedin.com/in/sanket-navnath-rathod) or contribute via PRs!
